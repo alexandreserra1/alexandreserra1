@@ -1,63 +1,28 @@
-
-<div align="center">
-
-<sub>S O F T W A R E &nbsp; E N G I N E E R I N G</sub>
-
 # Alexandre Serra
 
-**Backend / Data / Distributed Systems**
+**Software Engineer — Backend, Data & Distributed Systems**
 
-<sub>FLORIANÓPOLIS, BRAZIL</sub>
+Building reliable software, scalable architectures and high-performance data systems.
 
-<br>
+Exploring the intersection of distributed systems, artificial intelligence and software architecture.
 
-Building reliable systems at the intersection of  
-software, data and intelligence.
+### Areas of Interest
 
-</div>
+- Software Architecture & System Design
+- Distributed & Data-Intensive Systems
+- AI Engineering & Intelligent Agents
+- Performance & Reliability Engineering
 
----
+### Technologies
 
-### 01 — Engineering Focus
+Go · Python · Rust · SQL
 
-| Domain | Focus |
-| :--- | :--- |
-| **System Architecture** | Distributed systems, scalability & system design |
-| **Backend Engineering** | Performance, reliability & software architecture |
-| **Data Engineering** | Analytical databases & data-intensive systems |
-| **Artificial Intelligence** | LLMs, intelligent agents & orchestration |
-| **Geospatial Engineering** | Spatial databases & geospatial platforms |
+ClickHouse · DuckDB · PostgreSQL · PostGIS
 
-<br>
-
-### 02 — Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=go,python,rust,postgres,docker,kubernetes,redis,linux&theme=dark" />
-
-<br><br>
-
-![ClickHouse](https://img.shields.io/badge/ClickHouse-161B22?style=for-the-badge&logo=clickhouse&logoColor=FFCC01)
-![DuckDB](https://img.shields.io/badge/DuckDB-161B22?style=for-the-badge&logo=duckdb&logoColor=FFF000)
-![Airflow](https://img.shields.io/badge/Airflow-161B22?style=for-the-badge&logo=apacheairflow)
-![PostGIS](https://img.shields.io/badge/PostGIS-161B22?style=for-the-badge&logo=postgresql)
-
-</div>
-
-<br>
-
-### 03 — Current Exploration
-
-- Distributed Systems & Advanced System Design
-- AI Engineering & LLM Architectures
-- Multi-Agent Systems & Orchestration
-- Software Reliability & Engineering Quality
+Docker · Kubernetes · Redis · Airflow
 
 ---
 
-<div align="center">
+*Building systems. Exploring complexity. Engineering simplicity.*
 
-<sub>Exploring complexity. Engineering simplicity.</sub>
-
-</div>
+Florianópolis, Brazil
